@@ -12,7 +12,7 @@ final class HotKey {
 
     init?(id: UInt32, keyCode: UInt32, modifiers: UInt32, action: @escaping () -> Void) {
         guard Self.installHandler() else { return nil }
-        let hotKeyID = EventHotKeyID(signature: 0x5052_5346, id: id)  // "PRSF"
+        let hotKeyID = EventHotKeyID(signature: 0x5052_4D54, id: id)  // "PRMT"
         guard RegisterEventHotKey(
             keyCode, modifiers, hotKeyID, GetApplicationEventTarget(), 0, &ref) == noErr
         else { return nil }

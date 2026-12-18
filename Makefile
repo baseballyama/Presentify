@@ -1,5 +1,5 @@
-APP := build/Presentify.app
-BIN := $(APP)/Contents/MacOS/Presentify
+APP := build/PresenterMate.app
+BIN := $(APP)/Contents/MacOS/PresenterMate
 
 .PHONY: build run clean
 build: $(BIN)

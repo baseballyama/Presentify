@@ -1,4 +1,4 @@
-# Presentify
+# PresenterMate
 
 プレゼン中に、画面の好きな場所を赤い四角で囲む macOS のメニューバーアプリ（macOS 13 以降）。
 

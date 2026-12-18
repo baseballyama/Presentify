@@ -48,7 +48,7 @@ final class AppController: NSObject, NSApplicationDelegate {
     private func updateStatus() {
         drawItem.title = overlay.isDrawing ? "描画を終える（枠は残す）" : "赤い四角を描く"
         let symbol = overlay.isDrawing ? "rectangle.inset.filled" : "rectangle.dashed"
-        statusItem.button?.image = NSImage(systemSymbolName: symbol, accessibilityDescription: "Presentify")
+        statusItem.button?.image = NSImage(systemSymbolName: symbol, accessibilityDescription: "PresenterMate")
     }
 
     @objc private func toggleDrawing() { overlay.toggleDrawing() }
